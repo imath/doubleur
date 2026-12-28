@@ -8,21 +8,21 @@
  * @link      https://imathi.eu
  *
  * @retraceur-block
- * Plugin Name:        Doubleur
- * Plugin URI:         https://github.com/imath/doubleur
- * Plugin Type:        block
- * Description:        Authors can use this block to dub the post or page content in english.
- * Version:            1.4.0-alpha
- * Author:             imath
- * Author URI:         https://imathi.eu
- * Requires Retraceur: 3.2.0
- * Up to Retraceur:    4.0.0
- * Requires PHP:       7.4
- * Text Domain:        doubleur
- * License:            MIT License
- * License URI:        https://github.com/imath/doubleur/blob/master/LICENSE.md
- * Domain Path:        /languages/
- * GitHub Plugin URI:  https://github.com/imath/doubleur
+ * Plugin Name:            Doubleur
+ * Plugin URI:             https://github.com/imath/doubleur
+ * Plugin Type:            block
+ * Description:            Authors can use this block to dub the post or page content in english.
+ * Version:                1.4.0-alpha
+ * Author:                 imath
+ * Author URI:             https://imathi.eu
+ * Requires Retraceur:     3.2.0
+ * Tested up to Retraceur: 5.0.0
+ * Requires PHP:           7.4
+ * Text Domain:            doubleur
+ * License:                MIT License
+ * License URI:            https://github.com/imath/doubleur/blob/master/LICENSE.md
+ * Domain Path:            /languages/
+ * GitHub Plugin URI:      https://github.com/imath/doubleur
  */
 
 // Exit if accessed directly.
