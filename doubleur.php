@@ -103,19 +103,7 @@ add_action( 'init', 'doubleur_add_rewrite_rules', 11 );
  * @return boolean|array False if no other locales than en_US, the list of locales otherwise.
  */
 function doubleur_get_languages() {
-	$languages = get_available_languages();
-	$locale    = get_locale();
-
-	if ( ! $languages ) {
-		return false;
-	}
-
-	$default = array( 'en_US' );
-	if ( 'en_US' !== $locale ) {
-		array_unshift( $default, $locale );
-	}
-
-	return array_unique( array_merge( $default, $languages ) );
+	return array_unique( array( get_locale(), 'en_US' ) );
 }
 
 /**
