@@ -15,9 +15,9 @@
  * Version:                1.4.0-alpha
  * Author:                 imath
  * Author URI:             https://imathi.eu
- * Requires Retraceur:     3.2.0
+ * Requires Retraceur:     4.0.0
  * Tested up to Retraceur: 5.0.0
- * Requires PHP:           7.4
+ * Requires PHP:           8.3
  * Text Domain:            doubleur
  * License:                MIT License
  * License URI:            https://github.com/imath/doubleur/blob/master/LICENSE.md
