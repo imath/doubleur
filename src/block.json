@@ -8,7 +8,7 @@
 	"description": "Authors can use this block to dub the post or page content in english.",
 	"keywords": [ "Retraceur", "translation", "internationalization" ],
 	"textdomain": "doubleur",
-	"version": "1.0.0",
+	"version": "1.4.0-alpha",
 	"attributes": {
 		"useAsTitleTranslation": {
 			"type": "boolean",
